@@ -4,10 +4,10 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Computer%20Science%20Student-111827?style=for-the-badge&logo=academia&logoColor=white"/>
-<img src="https://img.shields.io/badge/Full--Stack%20Developer-111827?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/UI%2FUX%20Focused-111827?style=for-the-badge&logo=figma&logoColor=white"/>
-<img src="https://img.shields.io/badge/Always%20Learning-111827?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer%20Science%20Student-1a1b26?style=for-the-badge&logo=academia&logoColor=7aa2f7"/>
+<img src="https://img.shields.io/badge/Full--Stack%20Developer-1a1b26?style=for-the-badge&logo=visualstudiocode&logoColor=7aa2f7"/>
+<img src="https://img.shields.io/badge/UI%2FUX%20Focused-1a1b26?style=for-the-badge&logo=figma&logoColor=bb9af7"/>
+<img src="https://img.shields.io/badge/Always%20Learning-1a1b26?style=for-the-badge&logo=github&logoColor=9ece6a"/>
 
 <br><br>
 
@@ -69,56 +69,24 @@ maintainable, and enjoyable to use.
 PS C:\Users\Visitor\Portfolio> Get-TechStack
 ```
 
-### Languages
-
-![](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-### Frontend
-
-![](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
-![](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Backend
-
-![](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
-![](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-![](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
-
----
-
-```powershell
-PS C:\Users\Visitor\Portfolio> Get-Roadmap
-
-Status    Topic
-------    -----------------------------------
-
-[✓]       Clean Architecture
-
-[✓]       Backend API Design
-
-[✓]       Performance Optimization
-
-[...]     Distributed Systems
-
-[...]     Cloud Infrastructure
-
-[...]     DevOps
-```
+<table align="center">
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,java,py,php&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,laravel,supabase,mysql&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vercel,godot&theme=dark" /></td>
+  </tr>
+</table>
 
 ---
 
@@ -131,9 +99,11 @@ PS C:\Users\Visitor\Portfolio> git status
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Rachiminoff&theme=tokyonight"/>
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rachiminoff&theme=tokyonight"/>
 
-<br>
+<br><br>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rachiminoff&theme=tokyo-night&hide_border=true"/>
+<h3>Top Contributions</h3>
+
+<img src="https://github-contributor-stats.vercel.app/api?username=Rachiminoff" alt="Rachiminoff's top contributions" width="60%"/>
 
 </div>
 
@@ -141,18 +111,15 @@ PS C:\Users\Visitor\Portfolio> git status
 
 ```powershell
 PS C:\Users\Visitor\Portfolio> type philosophy.txt
-
-Good software doesn't draw attention to itself.
-
-It quietly solves problems through
-clarity,
-consistency,
-and thoughtful design.
-
-Technology evolves.
-
-Good engineering principles remain.
 ```
+
+<div align="center">
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3500&pause=1800&color=7AA2F7&center=true&vCenter=true&width=640&height=70&lines=Good+software+doesn't+draw+attention+to+itself.;It+quietly+solves+problems+through;clarity,+consistency,+and+thoughtful+design.;Technology+evolves.;Good+engineering+principles+remain." alt="Philosophy quote" />
+
+<sub>— <b>Rachiminoff</b></sub>
+
+</div>
 
 ```powershell
 PS C:\Users\Visitor\Portfolio> _
